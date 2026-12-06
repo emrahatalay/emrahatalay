@@ -10,7 +10,7 @@
 
 <p align="center">
   I'm Emrah Atalay. I run a team of AI agents: code gets written, tested and reviewed,<br>
-  and <b>every line passes human approval before it ships</b>. Web and mobile apps, games and automation, from idea to launch.
+  and <b>every line passes human approval before it ships</b>. Web, desktop and mobile apps, games and automation, from idea to launch.
 </p>
 
 <br>
@@ -26,6 +26,11 @@
 <a href="https://eatalay.dev/en/portfolio">
   <img src="assets/work-header.svg" width="100%" alt="Selected work: ideas taken to release, built alongside AI agents.">
 </a>
+
+<p>
+  <a href="https://eatalay.dev/en/projects/izly-app"><img src="assets/work-izly-app.svg" width="49%" alt="izly app — live SaaS web app for Instagram and YouTube. Your content gets published, you stay in control. Read the case study."></a>
+  <a href="https://eatalay.dev/en/projects/hizir"><img src="assets/work-hizir.svg" width="49%" alt="Hızır — open source download manager for Windows, macOS and Linux. Fast downloads, on every computer. Read the case study."></a>
+</p>
 
 <p>
   <a href="https://eatalay.dev/en/projects/hatim-app"><img src="assets/work-hatim-app.svg" width="49%" alt="Hatim App — live web and mobile app. Let's complete the Quran together. Read the case study."></a>
